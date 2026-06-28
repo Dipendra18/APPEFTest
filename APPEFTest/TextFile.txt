@@ -1,0 +1,41 @@
+﻿### **EF Core (Entity Framework Core)**
+
+EF Core is a lightweight, open-source Object Relational Mapper (ORM) that enables developers to work with databases using .NET objects instead of writing SQL queries.
+
+### **DbContext**
+
+DbContext is a core class in EF Core that manages database connections, tracks entity changes, and performs CRUD operations.
+
+
+### **Repository Pattern**
+
+The Repository Pattern is a design pattern that provides an abstraction layer between the Business Logic Layer (BLL) and Data Access Layer (DAL), allowing data access logic to be centralized and managed independently.
+
+# **Key Concepts**
+
+* **Abstraction:** Hides implementation details
+* **Flexibility:** Easy to modify or extend
+* **Testability:** Supports unit testing with mocks
+
+
+EF Core with Repository Pattern improves maintainability, scalability, and separation of concerns in modern applications.
+
+
+
+## **Application Architecture (3-Layer Architecture)**
+UI → BLL → DAL → Database (SQL Server / Oracle)
+```
+## **EF Core-Based Architecture**
+UI → BLL → Abstract Layer (Repository Pattern) → DbContext (EF Core) → Database
+```
+
+
+## **Data Fetching Strategies in EF Core**
+
+### **1. Eager Loading - Loads all required related data in a single query.
+
+### **2. Lazy Loading - Loads related data automatically when it is accessed.
+
+### **3. Explicit Loading - Loads related data manually when explicitly requested.
+
+
